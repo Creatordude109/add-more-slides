@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>slider</title>
+    </head>
+    <body>
+        <section>
+            <img src="altai-6943982_1280.jpg"class="myslides" style="width: 700px; height:700px;">
+            <img src="kurai-steppe-6690365_1280.jpg"class="myslides" style="width: 700px; height:700px;">
+            <img src="field-9295186_640.jpg" class="myslides" style="width: 700px; height:700px;">
+            <img src="download (83).jpg" class="myslides" style="width: 700px; height:700px;">
+            <img src="images (2).png" class="myslides" style="width: 700px; height:700px;">
+            <img src="altai-7033656_1280.jpg" class="myslides" style="width: 700px; height:700px;">
+        </section>
+        <script>
+            var myindex = 0;
+            carousel();
+            function carousel() {
+                var i ;
+                var x = document.getElementsByClassName("myslides");
+                for (i=0;i<x.lenght ;i++){
+                    x[i].style.display="none";
+                }
+                myindex++;
+                if(myindex > x.lenght){myindex=1};
+                x[myindex-1].style.display="block";
+                setTimeout(carousel,3000);
+            }
+        </script>
+    </body>
+</html>
